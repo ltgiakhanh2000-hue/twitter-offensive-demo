@@ -1,0 +1,5 @@
+Mo_hinh,PR_AUC_CV_TB,PR_AUC_CV_SD,F1_OOF,Precision_OOF,Recall_OOF,Nguong_OOF,Thoi_gian_giay
+Logistic Regression (C=1.0),0.4469,0.017,0.4478,0.3982,0.5116,0.69074,76.6
+LinearSVC (C=0.1),0.4402,0.017,0.4443,0.4306,0.4589,0.335372,58.9
+Random Forest (depth=30),0.2066,0.0168,0.2677,0.2043,0.3885,0.487424,172.7
+Naive Bayes (alpha=1.0),0.1743,0.007,0.2275,0.1801,0.3086,0.002179,1.6

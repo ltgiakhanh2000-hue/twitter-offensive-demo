@@ -1,0 +1,2 @@
+Mo_hinh,So_mau_AI,So_duong_AI,So_du_doan_1,PR_AUC_vs_AI,Precision_%,Recall_%,F1_%,Cohens_Kappa_vs_AI
+Logistic Regression L1 (C=1.0) + PlattCal,300,101,60,0.6173,63.33,37.62,47.2,0.2952

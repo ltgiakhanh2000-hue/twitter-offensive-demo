@@ -1,0 +1,6 @@
+Chi_tieu,B6_v1_Truoc_FT,B6_v2_Sau_FT,Chenh_lech
+Test PR-AUC (32.385 tweet),0.4895,0.5198,0.0303
+Test F1-score,0.4794,0.4805,0.0011
+AI 300 PR-AUC,0.568,0.6173,0.0493
+AI 300 F1 (%),46.15,47.2,1.05
+AI 300 Cohens Kappa,0.2614,0.2952,0.0338

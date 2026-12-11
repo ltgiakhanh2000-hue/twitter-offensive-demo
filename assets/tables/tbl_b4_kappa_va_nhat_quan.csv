@@ -1,0 +1,3 @@
+Phuong_an_nhan,So_mau,So_duong_AI,So_duong_du_doan,Accuracy_%,Precision_%,Recall_%,F1_%,Cohens_Kappa
+Cardiff goc (hate_score >= 0.5),300,101,110,49.67,27.27,29.7,28.44,-0.1027
+Nhan tinh chinh (is_offensive_refined),300,101,77,65.33,48.05,36.63,41.57,0.1756
